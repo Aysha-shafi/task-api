@@ -1,0 +1,104 @@
+/* Task list container */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+/* Each task card */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  color: #222; 
+  
+}
+
+
+.task-item.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+
+.task-details {
+  flex: 1;
+}
+
+.task-details h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+}
+
+.task-details p {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.3); 
+  font-size: 12px;
+  font-weight: 500;
+  color: #111;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+
+.task-actions {
+  display: flex;
+  flex-direction: row;  
+  gap: 12px;            
+  margin-left: 12px;
+}
+
+/* Action buttons */
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Delete button styling */
+.delete-btn {
+  color: #d11a2a;
+}
+
+.delete-btn:hover {
+  color: #a00;
+}
+
+
+.done-icon {
+  color: #2ecc71; 
+  font-size: 20px;
+}
+
+.not-done-icon {
+  color: #555;
+  font-size: 20px;
+}

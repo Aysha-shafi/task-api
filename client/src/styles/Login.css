@@ -1,0 +1,33 @@
+.login-register-form input {
+    width: 60%;
+    padding: 12px 14px;
+    margin: 10px 0;
+    border: 0px;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+   
+}
+
+.login-register-form{
+     margin-top: 90px;
+   
+    
+}
+
+.login-register-btn {
+    background: rgba(245, 241, 241, 0.84);
+    display: flex;
+    color: rgb(10, 10, 10);
+
+    font-size: 16px;
+    padding: 12px 55px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 60px;
+    margin-left: 190px;
+    box-shadow: 0 4px 12px rgba(14, 14, 15, 0.3);
+    transition: background 0.3s ease;
+
+}

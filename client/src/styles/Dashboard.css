@@ -1,0 +1,152 @@
+.dashboard {
+  display: flex;
+  min-height: calc(100vh - 64px); 
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #fff;
+  padding: 20px;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 64px; 
+  left: 0;
+  bottom: 0;
+  overflow-y: auto;
+}
+
+/* Calendar */
+.calendar-box {
+  padding: 10px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-box .react-calendar {
+  border: none;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background: transparent;
+}
+
+.calendar-box .react-calendar * {
+  font-size: 13px;
+  color: #374151;
+}
+
+
+
+
+/* Lists */
+.lists h4 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.lists ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lists li {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  background: #f9fafb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.lists li:hover {
+  background: #f3f4f6;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  margin-left: 230px; 
+  padding: 30px;
+  margin-top: 64px; 
+  background-color: white;
+  
+}
+
+.main-header h2 {
+  margin: 0 0 20px 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Task area */
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-input {
+  background: #f5f5f5bc;       
+  border: none;               
+  border-bottom: 1px solid #ccc; 
+  padding: 12px 14px;
+  border-radius: 8px;         
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04); 
+}
+
+.task-input:focus {
+  border-bottom: 1px solid #555; 
+  background: #fff;             
+}
+
+.task-btn {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s ease;
+}
+
+.task-btn:hover {
+  background: #555;
+}
+input::placeholder,
+textarea::placeholder {
+  color:black;     
+}
+.fab-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: white;
+  color:black;
+  font-size: 1.8rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: 0.2s ease;
+  z-index: 999;
+}
+
